@@ -31,6 +31,9 @@ news-feed/
 ### Science (English)
 - **science-en.opml.xml** - Scientific publications and research
 
+### Health (Vietnamese)
+- **health-vi.opml.xml** - Vietnamese evidence-based medical and health guides
+
 ### Spanish Content
 - **tech-es.opml.xml** - Spanish technology news
 - **science-es.opml.xml** - Spanish science news
