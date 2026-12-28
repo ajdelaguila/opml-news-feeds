@@ -5,6 +5,7 @@ sources:
   - global-briefing.opml.xml
   - tech-en.opml.xml
   - science-en.opml.xml
+  - health-vi.opml.xml
   - tech-es.opml.xml
   - tech-ro.opml.xml
   - tech-ja.opml.xml
